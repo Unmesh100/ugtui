@@ -1,0 +1,51 @@
+{
+  "name": "ugtui",
+  "version": "1.0.1",
+  "description": "A beautiful terminal UI framework for Node.js - Create interactive CLI applications with ease",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "docs.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build",
+    "example": "ts-node examples/demo.ts"
+  },
+  "keywords": [
+    "tui",
+    "terminal",
+    "ui",
+    "cli",
+    "ncurses",
+    "console",
+    "curses",
+    "terminal-ui",
+    "command-line",
+    "interactive",
+    "interface"
+  ],
+  "author": "Unmesh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/unmesh/ugtui"
+  },
+  "homepage": "https://github.com/unmesh/ugtui#readme",
+  "bugs": {
+    "url": "https://github.com/unmesh/ugtui/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}

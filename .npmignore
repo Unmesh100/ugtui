@@ -1,0 +1,24 @@
+# Source files (we publish dist instead)
+src/
+examples/
+*.ts
+tsconfig.json
+
+# Development files
+.git/
+.gitignore
+.vscode/
+.idea/
+*.log
+
+# Test directories
+test/
+tests/
+spec/
+
+# Additional documentation
+# API.md, QUICK_REFERENCE.md (optional docs can be added back later)
+
+# Build artifacts (keep dist)
+!.gitkeep
+.DS_Store
